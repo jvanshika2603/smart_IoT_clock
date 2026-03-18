@@ -1,8 +1,8 @@
-# 📟 ESP8266 NTP Clock with RTC & Auto Brightness
+#  ESP8266 NTP Clock with RTC & Auto Brightness
 
 A smart digital clock built using ESP8266, DS3231 RTC, and TM1637 display.
 
-## 🚀 Features
+## Features
 - WiFi setup using WiFiManager (no hardcoding)
 - NTP time synchronization
 - RTC backup (DS3231)
@@ -10,13 +10,13 @@ A smart digital clock built using ESP8266, DS3231 RTC, and TM1637 display.
 - Auto brightness using LDR
 - Works offline after sync
 
-## 🧰 Components
+## Components
 - ESP8266 (NodeMCU / ESP-12E)
 - TM1637 7-segment display
 - DS3231 RTC
 - LDR + 10K resistor
 
-## 🔌 Connections
+## Connections
 
 ### TM1637
 CLK → D5  
@@ -29,7 +29,7 @@ SCL → D1
 ### LDR
 3.3V → 10K → A0 → LDR → GND  
 
-## ⚙️ Working
+## Working
 1. Connects WiFi using WiFiManager  
 2. Fetches time from NTP  
 3. Updates RTC if needed  
@@ -37,8 +37,8 @@ SCL → D1
 5. Syncs once daily  
 6. Adjusts brightness using LDR  
 
-## 🕒 Time Settings
+## Time Settings
 UTC Offset: 19800 (IST)
 
-## 👩‍💻 Author
+## Author
 Vanshika Jain (2026)
