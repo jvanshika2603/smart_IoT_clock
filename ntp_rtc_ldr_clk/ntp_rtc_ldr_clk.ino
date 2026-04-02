@@ -1,17 +1,28 @@
 // ****************************************************************************************************
 //
-// This code uses - Common Anode 7 Segment display, ESP8266, TM1637, DS3231, 10K resistance & LDR.
+// Hardware Used:
+// - Common Anode 7-Segment Display
+// - ESP8266
+// - TM1637 Display Module
+// - DS3231 RTC Module
+// - 10K Resistor
+// - LDR (Light Dependent Resistor)
 //
-// Below the flow of the code:
+// Code Workflow:
 //
-// 1. Wifimanager avoids requirement to hardcoded SSDI/Password
-// 2. Makes 10 retries to connect to NTP. If failed, skips setting RTC and uses pre-set RTC time
-// 3. If NTP response received, sets RTC if RTC chip time (H, M, S) is not same as NTP time
-// 4. Loop fetches time from RTC chip and displays on 7 segments
-// 5. Syncs with NTP once everyday on pre-defined time
-// 6. Checks A0 analog input value to change dipsplay brightness depending upon ambient light
+// 1. Uses WiFiManager to eliminate the need for hardcoding SSID and password.
+// 2. Attempts to connect to NTP server up to 10 times.
+//    - If unsuccessful, skips RTC update and continues using the existing RTC time.
+// 3. Upon successful NTP response:
+//    - Compares RTC time (hours, minutes, seconds) with NTP time.
+//    - Updates RTC only if there is a mismatch.
+// 4. Continuously reads time from the RTC module and displays it on the 7-segment display.
+// 5. Performs automatic NTP synchronization once daily at a predefined time.
+// 6. Monitors analog input (A0) from LDR:
+//    - Adjusts display brightness based on ambient light conditions.
 //
-// Vanshika Jain - Jan 17, 2026
+// Author: Vanshika Jain
+// Date: January, 2026
 //
 // *****************************************************************************************************
 
